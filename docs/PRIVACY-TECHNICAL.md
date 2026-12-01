@@ -17,7 +17,7 @@
 > Die Abschnitte unten beschreiben teils noch den Stand bei Vercel (18.11.2026); wo sie Vercel nennen, gilt jetzt das hier Gesagte.
 
 
-Stand: 18.11.2026 · gehört zu `web/datenschutz/index.html` (öffentlich unter `https://counter.bf0.by0.link/datenschutz/`).
+Stand: 01.12.2026 · gehört zu `web/datenschutz/index.html` (öffentlich unter `https://counter.bf0.by0.link/datenschutz/`).
 Diese Datei liegt außerhalb von `web/` und wird deshalb nicht ausgeliefert (siehe „Hosting“).
 
 ## Hosting und Auslieferung (ermittelt, nicht vollständig aus dem Repo ableitbar)
